@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+header {
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    font-size: 2rem;
+    font-weight: 700;
+    box-shadow: 0 0 10px 5px #c6d6ed;
+}
+
+button {
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+main>div:first-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+main>div:first-child button {
+    padding: 15px 30px;
+    font-weight: 900;
+}
+
+#books-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 20px;
+    min-height: calc(100%-50px);
+}
+
+.book {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    min-width: 31%;
+    flex-basis: 300px;
+    min-height: 30%;
+    padding: 20px;
+    margin: 0.75%;
+    box-shadow: 0 0 10px gray;
+    border-radius: 5px;
+}
+
+.book button {
+    width: 95%;
+    margin: auto;
+    padding: 15px 30px;
+
+}
+
+.book .remove-btn {
+    background-color: #c6d6ed;
+}
+
+#overlay {
+    min-height: 100vh;
+    background: rgba(189, 189, 189, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    inset: 0;
+}
+
+form {
+    min-width: 320px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 30px;
+    border-radius: 5px;
+    background-color: #ffffff;
+}
+
+form input {
+    padding: 10px;
+    caret-color: #1571f2;
+    font-size: 1.2rem;
+}
+
+form button {
+    background-color: #1571f2;
+    color: white;
+    padding: 10px;
+    transition-property: all;
+    transition-duration: 0.2s;
+}
+
+form button:hover {
+    background-color: #0b5ac7;
+
+}
+
+.read-flag-btn {
+    color: white;
+}
+
+.read-flag-btn.read {
+    background-color: #059d23;
+}
+
+.read-flag-btn.un-read {
+    background-color: #ed1212;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css"
+        integrity="sha512-t7Few9xlddEmgd3oKZQahkNI4dS6l80+eGEzFQiqtyVYdvcSG2D3Iub77R20BdotfRPA9caaRkg1tyaJiPmO0g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Library</title>
+</head>
+
+<body>
+    <header>
+        <p>Library</p>
+    </header>
+    <main>
+        <div>
+            <button id="add-book-interface-btn"><i class="bi bi-plus"></i> add book</button>
+        </div>
+        <div id="books-container">
+
+        </div>
+        <div id="overlay">
+            <form id="add-book-form">
+                <input type="text" name="book-title" placeholder="Enter book title">
+                <input type="text" name="book-author" placeholder="Enter author name">
+                <input type="number" name="book-pages-number" value="20" min="3" max="1000">
+                <button type="submit">add book</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="open-close-overlay.js"></script>
+    <script src="add-remove-unread-books.js"></script>
+</body>
+
+</html>
